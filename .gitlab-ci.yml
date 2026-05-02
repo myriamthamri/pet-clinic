@@ -69,4 +69,4 @@ package_job:
       -Djava.awt.headless=true
       --batch-mode --errors --fail-at-end --show-version -DinstallAtEnd=true -DdeployAtEnd=true
     - docker compose build
-    - docker compose push
+    - docker compose push 
